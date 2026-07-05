@@ -758,7 +758,7 @@ export default function App() {
                   <p style={{fontSize:'.86rem',color:'var(--text-3)',marginBottom:'1.5rem'}}>Mechanical Engineer · CAD Designer · Full Stack Developer</p>
                   <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(200px,1fr))',gap:'.75rem',marginBottom:'1.5rem'}}>
                     {[
-                      {href:'mailto:s2007dharanidharan@gmail.com',icon:Mail,label:'Email',value:'s2007dharanidharan@gmail.com',color:'var(--purple)'},
+                      {href:'https://mail.google.com/mail/?view=cm&to=s2007dharanidharan@gmail.com',icon:Mail,label:'Email',value:'s2007dharanidharan@gmail.com',color:'var(--purple)'},
                       {href:'https://www.linkedin.com/in/dharanidharan-r-s-a92612337',icon:Linkedin,label:'LinkedIn',value:'dharanidharan-r-s',color:'var(--cyan)'},
                       {href:'https://github.com/s2007dharanidharan-cloud',icon:Github,label:'GitHub',value:'s2007dharanidharan-cloud',color:'var(--gold)'},
                     ].map(l=>(
@@ -825,7 +825,7 @@ export default function App() {
             </div>
             <div style={{display:'flex',alignItems:'center',gap:'.625rem'}}>
               {[
-                {href:'mailto:s2007dharanidharan@gmail.com',icon:Mail,label:'Email'},
+                {href:'https://mail.google.com/mail/?view=cm&to=s2007dharanidharan@gmail.com',icon:Mail,label:'Email'},
                 {href:'https://github.com/s2007dharanidharan-cloud',icon:Github,label:'GitHub'},
                 {href:'https://www.linkedin.com/in/dharanidharan-r-s-a92612337',icon:Linkedin,label:'LinkedIn'},
               ].map(l=>(
