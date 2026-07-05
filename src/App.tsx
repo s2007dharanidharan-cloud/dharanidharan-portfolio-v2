@@ -449,7 +449,7 @@ const CERTS = [
   {title:'ProSimulator Certification',org:'ProSim'},
 ]
 const EDU = [
-  {school:'Kongu Engineering College',degree:'B.E. — Mechanical Engineering',period:'2024 – 2028',score:'CGPA 8.78 / 10.0',icon:'🎓'},
+  {school:'Kongu Engineering College',degree:'B.E. — Mechanical Engineering',period:'2024 – 2028',score:'CGPA 8.74 / 10.0',icon:'🎓'},
   {school:'PM SHRI Kendriya Vidyalaya No.1, Madurai',degree:'Class XII — CBSE',period:'2024',score:'85.6%',icon:'📚'},
   {school:'PM SHRI Kendriya Vidyalaya No.1, Madurai',degree:'Class X — CBSE',period:'2022',score:'74.6%',icon:'📖'},
 ]
@@ -541,7 +541,7 @@ export default function App() {
             </Reveal>
             <Reveal delay={400}>
               <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:'1rem',maxWidth:360}}>
-                {[{n:8.78,s:'CGPA',sfx:'',color:'var(--purple)'},{n:7,s:'Projects',sfx:'+',color:'var(--cyan)'},{n:5,s:'Awards',sfx:'',color:'var(--gold)'}].map(m=>(
+                {[{n:8.74,s:'CGPA',sfx:'',color:'var(--purple)'},{n:7,s:'Projects',sfx:'+',color:'var(--cyan)'},{n:5,s:'Awards',sfx:'',color:'var(--gold)'}].map(m=>(
                   <div key={m.s} className="stat-card">
                     <div style={{fontSize:'1.8rem',fontWeight:800,fontFamily:'var(--ff-mono)',color:m.color}}><Counter to={m.n} suffix={m.sfx}/></div>
                     <div style={{fontSize:'.65rem',textTransform:'uppercase',letterSpacing:'.15em',color:'var(--text-3)',marginTop:'.3rem',fontWeight:600}}>{m.s}</div>
@@ -579,7 +579,7 @@ export default function App() {
                 <div className="card" style={{padding:'2rem'}}>
                   <p style={{fontSize:'1.05rem',lineHeight:1.85,color:'var(--text-2)',marginBottom:'1rem'}}>
                     I'm a Mechanical Engineering student at <span style={{color:'var(--text)',fontWeight:700}}>Kongu Engineering College</span> with a CGPA of{' '}
-                    <span className="tgcg" style={{fontWeight:800}}>8.78</span>. I bridge two worlds: the precision of mechanical systems and the elegance of software development.
+                    <span className="tgcg" style={{fontWeight:800}}>8.74</span>. I bridge two worlds: the precision of mechanical systems and the elegance of software development.
                   </p>
                   <p style={{fontSize:'1rem',lineHeight:1.85,color:'var(--text-2)'}}>
                     From designing a jet engine in PTC Creo to shipping a full-stack MERN application — I believe the best engineers are also builders who can code.
@@ -786,26 +786,26 @@ export default function App() {
               </Reveal>
 
               <Reveal delay={100}>
-                <form onSubmit={e=>{e.preventDefault();alert("Thanks! I'll get back to you soon.")}} className="card" style={{padding:'2rem',display:'grid',gap:'1rem'}}>
+                <form action="https://formspree.io/f/meebnolz" method="POST" className="card" style={{padding:'2rem',display:'grid',gap:'1rem'}}>
                   <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'1rem'}}>
                     {['Name','Email'].map(f=>(
                       <label key={f} style={{display:'grid',gap:'.4rem'}}>
                         <span style={{fontFamily:'var(--ff-mono)',fontSize:'.63rem',textTransform:'uppercase',letterSpacing:'.15em',color:'var(--text-3)',fontWeight:600}}>{f}</span>
-                        <input type={f==='Email'?'email':'text'} required placeholder={f==='Email'?'you@example.com':'Your name'} className="inp"/>
+                        <input type={f==='Email'?'email':'text'} name={f==='Email'?'email':'name'} required placeholder={f==='Email'?'you@example.com':'Your name'} className="inp"/>
                       </label>
                     ))}
                   </div>
                   <label style={{display:'grid',gap:'.4rem'}}>
                     <span style={{fontFamily:'var(--ff-mono)',fontSize:'.63rem',textTransform:'uppercase',letterSpacing:'.15em',color:'var(--text-3)',fontWeight:600}}>Subject</span>
-                    <input placeholder="Internship opportunity / Collaboration" className="inp"/>
+                    <input name="subject" placeholder="Internship opportunity / Collaboration" className="inp"/>
                   </label>
                   <label style={{display:'grid',gap:'.4rem'}}>
                     <span style={{fontFamily:'var(--ff-mono)',fontSize:'.63rem',textTransform:'uppercase',letterSpacing:'.15em',color:'var(--text-3)',fontWeight:600}}>Message</span>
-                    <textarea required rows={5} placeholder="Tell me about your project or opportunity…" className="inp" style={{resize:'none'}}/>
+                    <textarea name="message" required rows={5} placeholder="Tell me about your project or opportunity…" className="inp" style={{resize:'none'}}/>
                   </label>
                   <div style={{display:'flex',gap:'.75rem',flexWrap:'wrap'}}>
                     <button type="submit" className="btn btn-main"><Send size={15}/> Send Message</button>
-                    <a href="mailto:s2007dharanidharan@gmail.com" className="btn btn-out"><Mail size={15}/> Email Directly</a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=s2007dharanidharan@gmail.com" target="_blank" rel="noreferrer" className="btn btn-out"><Mail size={15}/> Email Directly</a>
                   </div>
                 </form>
               </Reveal>

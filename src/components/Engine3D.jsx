@@ -264,12 +264,12 @@ export default function Engine3D() {
       </Canvas>
 
       <div style={{
-        position: 'absolute', bottom: 8, left: 0, right: 0, textAlign: 'center',
-        fontSize: '.68rem', fontFamily: 'var(--ff-mono,monospace)',
-        color: 'rgba(255,255,255,.38)', letterSpacing: '.08em', pointerEvents: 'none',
-      }}>
-        drag to rotate · scroll to zoom · click to {exploded ? 'assemble' : 'explode'}
-      </div>
+  position: 'absolute', bottom: 8, left: 0, right: 0, textAlign: 'center',
+  fontSize: '.68rem', fontFamily: 'var(--ff-mono,monospace)',
+  color: 'rgba(255,255,255,.38)', letterSpacing: '.08em', pointerEvents: 'none',
+}}>
+  drag to rotate · scroll to zoom · click to {exploded ? 'assemble' : 'explode'}
+</div>
 
       {exploded && (
         <div style={{
