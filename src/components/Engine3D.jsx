@@ -232,17 +232,12 @@ export default function Engine3D() {
       onClick={() => { setExplodeTrigger(v => v + 1); setExploded(v => !v) }}
       style={{ width: '100%', height: '100%', cursor: 'pointer', position: 'relative', touchAction: 'none', minHeight: 400 }}
     >
-      <div style={{
-        position: 'absolute', inset: 0,
-        background: 'radial-gradient(ellipse at 55% 50%, rgba(255,255,255,0.08) 0%, rgba(200,210,255,0.05) 50%, transparent 80%)',
-        pointerEvents: 'none', borderRadius: 16,
-      }} />
 
  <Canvas
   shadows
   camera={{ position: [0, 400, 6000], fov: 28, near: 1, far: 15000 }}
   gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
-  style={{ background: 'rgba(255,255,255,0.04)', width: '100%', height: '100%' }}
+  style={{ background: 'transparent', width: '100%', height: '100%' }}
   dpr={[1, 1.5]}
 >
         <ambientLight intensity={1.1} />

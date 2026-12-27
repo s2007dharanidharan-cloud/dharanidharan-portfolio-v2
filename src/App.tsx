@@ -72,7 +72,7 @@ function Particles() {
     id:i, size:Math.random()*3+1.5,
     left:Math.random()*100, top:Math.random()*100,
     delay:Math.random()*8, dur:Math.random()*6+6,
-    color: i%3===0?'rgba(124,58,237,0.5)':i%3===1?'rgba(8,145,178,0.5)':'rgba(217,119,6,0.5)',
+    color: i%3===0?'rgba(59,130,246,0.5)':i%3===1?'rgba(8,145,178,0.5)':'rgba(217,119,6,0.5)',
   }))
   return (
     <div style={{ position:'absolute', inset:0, overflow:'hidden', pointerEvents:'none', zIndex:0 }}>
@@ -95,7 +95,7 @@ function RotatingRole() {
     }, 2400)
     return () => clearInterval(cycle)
   }, [])
-  const colors = ['#A78BFA','#22D3EE','#FCD34D']
+  const colors = ['#60A5FA','#22D3EE','#FCD34D']
   return (
     <span style={{
       display:'inline-block', fontFamily:'var(--ff-mono)',
@@ -136,18 +136,18 @@ function Splash({ onDone }) {
   return (
     <div style={{
       position:'fixed', inset:0, zIndex:9999,
-      background:'linear-gradient(135deg,#0D0820 0%,#07050F 55%,#0A0618 100%)',
+      background:'linear-gradient(135deg,#0B0F14 0%,#0B0F14 55%,#0B0F14 100%)',
       display:'grid', gridTemplateColumns:'50fr 50fr',
       height:'100dvh', width:'100vw',
       animation: phase==='out' ? 'splashOut .4s ease forwards' : 'splashIn .3s ease forwards',
       overflow:'hidden',
     }}>
-      <div style={{ position:'absolute', width:520, height:520, borderRadius:'50%', background:'rgba(124,58,237,0.14)', filter:'blur(110px)', top:'-18%', left:'-8%', pointerEvents:'none' }}/>
+      <div style={{ position:'absolute', width:520, height:520, borderRadius:'50%', background:'rgba(59,130,246,0.14)', filter:'blur(110px)', top:'-18%', left:'-8%', pointerEvents:'none' }}/>
       <div style={{ position:'absolute', width:420, height:420, borderRadius:'50%', background:'rgba(8,145,178,0.09)', filter:'blur(90px)', bottom:'-15%', right:'-5%', pointerEvents:'none' }}/>
 
       <div className="splash-photo" style={{ position:'relative', overflow:'hidden' }}>
-        <div style={{ position:'absolute', inset:0, background:'linear-gradient(to right,transparent 50%,#07050F 100%)', zIndex:2, pointerEvents:'none' }}/>
-        <div style={{ position:'absolute', bottom:0, left:0, right:0, height:'30%', background:'linear-gradient(to top,#07050F,transparent)', zIndex:2, pointerEvents:'none' }}/>
+        <div style={{ position:'absolute', inset:0, background:'linear-gradient(to right,transparent 50%,#0B0F14 100%)', zIndex:2, pointerEvents:'none' }}/>
+        <div style={{ position:'absolute', bottom:0, left:0, right:0, height:'30%', background:'linear-gradient(to top,#0B0F14,transparent)', zIndex:2, pointerEvents:'none' }}/>
         <img
           src="/images/dharanidharan.jpg"
           alt="Dharanidharan R S"
@@ -155,14 +155,14 @@ function Splash({ onDone }) {
           onError={e => {
             const img = e.target
             img.style.display = 'none'
-            img.parentElement.style.background = 'linear-gradient(145deg,rgba(124,58,237,.22),rgba(8,145,178,.14))'
+            img.parentElement.style.background = 'linear-gradient(145deg,rgba(59,130,246,.22),rgba(8,145,178,.14))'
             img.parentElement.innerHTML += `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.75rem;color:rgba(255,255,255,.3)"><span style="font-size:6rem">👤</span><span style="font-size:.68rem;font-family:monospace;letter-spacing:.1em;text-align:center;padding:0 2rem">Upload dharanidharan.jpg<br/>to /public/images/</span></div>`
           }}
         />
         <div style={{ position:'absolute', bottom:0, left:0, zIndex:3, padding:'2rem 2rem 1.75rem' }}>
           <h2 style={{ fontSize:'clamp(1.6rem,3.4vw,2.6rem)', fontWeight:900, color:'#fff', lineHeight:1.08, letterSpacing:'-0.03em', textShadow:'0 2px 40px rgba(0,0,0,.75)', margin:0 }}>
             Dharanidharan{' '}
-            <span style={{ background:'linear-gradient(135deg,#A78BFA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent' }}>R S</span>
+            <span style={{ background:'linear-gradient(135deg,#60A5FA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent' }}>R S</span>
           </h2>
         </div>
       </div>
@@ -173,14 +173,14 @@ function Splash({ onDone }) {
         position:'relative', zIndex:3, gap:'clamp(.6rem,1.6vh,1.25rem)',
         height:'100%', overflow:'hidden',
       }}>
-        <div style={{ display:'inline-flex', alignItems:'center', gap:'.5rem', background:'rgba(124,58,237,0.14)', border:'1px solid rgba(124,58,237,0.4)', borderRadius:9999, padding:'.36rem .9rem' }}>
+        <div style={{ display:'inline-flex', alignItems:'center', gap:'.5rem', background:'rgba(59,130,246,0.14)', border:'1px solid rgba(59,130,246,0.4)', borderRadius:9999, padding:'.36rem .9rem' }}>
           <span style={{ width:7, height:7, borderRadius:'50%', background:'#22D3EE', boxShadow:'0 0 8px #22D3EE', display:'inline-block' }}/>
           <span style={{ fontSize:'.66rem', fontFamily:'var(--ff-mono)', color:'#22D3EE', letterSpacing:'.22em', fontWeight:700 }}>PORTFOLIO</span>
         </div>
 
         <div>
           <p style={{ fontSize:'clamp(2rem,4vw,3rem)', fontWeight:900, lineHeight:1.18, letterSpacing:'-0.025em', margin:0 }}>
-            <span style={{ background:'linear-gradient(135deg,#A78BFA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent' }}>Turning Ideas</span>
+            <span style={{ background:'linear-gradient(135deg,#60A5FA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent' }}>Turning Ideas</span>
             {' '}
             <span style={{ color:'rgba(255,255,255,.95)' }}>into Reality</span>
             <br/>
@@ -195,7 +195,7 @@ function Splash({ onDone }) {
 
         <div style={{ display:'flex', flexDirection:'column', gap:'.45rem', width:'100%', maxWidth:320 }}>
           {[
-            { icon:'⚙️', label:'Mechanical Engineer', bg:'rgba(124,58,237,0.18)', border:'rgba(124,58,237,0.45)', text:'#A78BFA' },
+            { icon:'⚙️', label:'Mechanical Engineer', bg:'rgba(59,130,246,0.18)', border:'rgba(59,130,246,0.45)', text:'#60A5FA' },
             { icon:'💻', label:'Full Stack Developer', bg:'rgba(8,145,178,0.18)',   border:'rgba(8,145,178,0.45)',  text:'#22D3EE' },
             { icon:'✏️', label:'CAD Designer',         bg:'rgba(217,119,6,0.18)',   border:'rgba(217,119,6,0.45)',  text:'#FCD34D' },
           ].map(t => (
@@ -211,12 +211,12 @@ function Splash({ onDone }) {
             <svg className="gear gear-big" viewBox="0 0 100 100" width="56" height="56">
               <defs>
                 <linearGradient id="gearGradA" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#7C3AED"/>
+                  <stop offset="0%" stopColor="#3B82F6"/>
                   <stop offset="100%" stopColor="#22D3EE"/>
                 </linearGradient>
               </defs>
               <path fill="url(#gearGradA)" d="M50 6c2.2 0 4.4.1 6.5.4l2 9.3c3.4.8 6.6 2.1 9.5 3.8l8.2-5c3.5 2.7 6.6 5.8 9.3 9.3l-5 8.2c1.7 2.9 3 6.1 3.8 9.5l9.3 2c.3 2.1.4 4.3.4 6.5s-.1 4.4-.4 6.5l-9.3 2c-.8 3.4-2.1 6.6-3.8 9.5l5 8.2c-2.7 3.5-5.8 6.6-9.3 9.3l-8.2-5c-2.9 1.7-6.1 3-9.5 3.8l-2 9.3c-2.1.3-4.3.4-6.5.4s-4.4-.1-6.5-.4l-2-9.3c-3.4-.8-6.6-2.1-9.5-3.8l-8.2 5c-3.5-2.7-6.6-5.8-9.3-9.3l5-8.2c-1.7-2.9-3-6.1-3.8-9.5l-9.3-2c-.3-2.1-.4-4.3-.4-6.5s.1-4.4.4-6.5l9.3-2c.8-3.4 2.1-6.6 3.8-9.5l-5-8.2c2.7-3.5 5.8-6.6 9.3-9.3l8.2 5c2.9-1.7 6.1-3 9.5-3.8l2-9.3C45.6 6.1 47.8 6 50 6z"/>
-              <circle cx="50" cy="50" r="19" fill="#0D0820"/>
+              <circle cx="50" cy="50" r="19" fill="#0B0F14"/>
             </svg>
             <svg className="gear gear-small" viewBox="0 0 100 100" width="30" height="30">
               <defs>
@@ -226,11 +226,11 @@ function Splash({ onDone }) {
                 </linearGradient>
               </defs>
               <path fill="url(#gearGradB)" d="M50 6c2.2 0 4.4.1 6.5.4l2 9.3c3.4.8 6.6 2.1 9.5 3.8l8.2-5c3.5 2.7 6.6 5.8 9.3 9.3l-5 8.2c1.7 2.9 3 6.1 3.8 9.5l9.3 2c.3 2.1.4 4.3.4 6.5s-.1 4.4-.4 6.5l-9.3 2c-.8 3.4-2.1 6.6-3.8 9.5l5 8.2c-2.7 3.5-5.8 6.6-9.3 9.3l-8.2-5c-2.9 1.7-6.1 3-9.5 3.8l-2 9.3c-2.1.3-4.3.4-6.5.4s-4.4-.1-6.5-.4l-2-9.3c-3.4-.8-6.6-2.1-9.5-3.8l-8.2 5c-3.5-2.7-6.6-5.8-9.3-9.3l5-8.2c-1.7-2.9-3-6.1-3.8-9.5l-9.3-2c-.3-2.1-.4-4.3-.4-6.5s.1-4.4.4-6.5l9.3-2c.8-3.4 2.1-6.6 3.8-9.5l-5-8.2c2.7-3.5 5.8-6.6 9.3-9.3l8.2 5c2.9-1.7 6.1-3 9.5-3.8l2-9.3C45.6 6.1 47.8 6 50 6z"/>
-              <circle cx="50" cy="50" r="19" fill="#0D0820"/>
+              <circle cx="50" cy="50" r="19" fill="#0B0F14"/>
             </svg>
           </div>
           <div>
-            <div style={{ fontSize:'clamp(1.3rem,2.6vw,1.9rem)', fontWeight:900, fontFamily:'var(--ff-mono)', background:'linear-gradient(135deg,#A78BFA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent', lineHeight:1 }}>{pct}%</div>
+            <div style={{ fontSize:'clamp(1.3rem,2.6vw,1.9rem)', fontWeight:900, fontFamily:'var(--ff-mono)', background:'linear-gradient(135deg,#60A5FA,#22D3EE)', WebkitBackgroundClip:'text', WebkitTextFillColor:'transparent', lineHeight:1 }}>{pct}%</div>
             <div style={{ fontSize:'.66rem', color:'rgba(255,255,255,.35)', fontFamily:'var(--ff-mono)', marginTop:'.22rem', letterSpacing:'.1em' }}>Loading portfolio…</div>
           </div>
         </div>
@@ -238,7 +238,7 @@ function Splash({ onDone }) {
 
       <style>{`
         .gear-rig{ position:relative; width:56px; height:56px; flex-shrink:0; }
-        .gear{ position:absolute; filter: drop-shadow(0 2px 10px rgba(124,58,237,0.35)); transform-origin: 50% 50%; }
+        .gear{ position:absolute; filter: drop-shadow(0 2px 10px rgba(59,130,246,0.35)); transform-origin: 50% 50%; }
         .gear-big{ top:0; left:0; animation: spinCW 2.6s linear infinite; }
         .gear-small{ top:30px; left:30px; animation: spinCCW 1.7s linear infinite; }
         @keyframes spinCW{ from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
@@ -269,7 +269,7 @@ function Navbar({ dark, setDark }) {
     <header style={{ position:'fixed', inset:'0 0 auto', zIndex:50, transition:'all .3s', padding:scrolled?'0.5rem 0':'0.9rem 0' }} className={scrolled?'nav-scroll':''}>
       <div className="container" style={{ display:'flex', alignItems:'center', justifyContent:'space-between' }}>
         <a href="#" style={{ display:'flex', alignItems:'center', gap:'.6rem', fontFamily:'var(--ff-display)', fontWeight:800, fontSize:'1.1rem' }}>
-          <span style={{ width:38, height:38, borderRadius:'.75rem', background:'var(--grad)', display:'grid', placeItems:'center', color:'#fff', fontWeight:900, fontSize:'1.1rem', boxShadow:'0 4px 16px rgba(124,58,237,0.35)' }}>D</span>
+          <span style={{ width:38, height:38, borderRadius:'.75rem', background:'var(--grad)', display:'grid', placeItems:'center', color:'#fff', fontWeight:900, fontSize:'1.1rem', boxShadow:'0 4px 16px rgba(59,130,246,0.35)' }}>D</span>
           <span className="tgpc">Dharanidharan.</span>
         </a>
         <nav style={{ display:'flex', alignItems:'center', gap:'.1rem' }} className="desktop-nav">
@@ -313,7 +313,7 @@ function BackToTop() {
   useEffect(()=>{const fn=()=>setShow(window.scrollY>600);window.addEventListener('scroll',fn);return()=>window.removeEventListener('scroll',fn)},[])
   if(!show)return null
   return(
-    <button onClick={()=>window.scrollTo({top:0,behavior:'smooth'})} style={{ position:'fixed', bottom:24, right:24, zIndex:40, width:48, height:48, borderRadius:'50%', background:'var(--grad)', border:'none', cursor:'pointer', display:'grid', placeItems:'center', color:'#fff', boxShadow:'0 4px 20px rgba(124,58,237,0.4)', transition:'transform .25s' }}
+    <button onClick={()=>window.scrollTo({top:0,behavior:'smooth'})} style={{ position:'fixed', bottom:24, right:24, zIndex:40, width:48, height:48, borderRadius:'50%', background:'var(--grad)', border:'none', cursor:'pointer', display:'grid', placeItems:'center', color:'#fff', boxShadow:'0 4px 20px rgba(59,130,246,0.4)', transition:'transform .25s' }}
       onMouseEnter={e=>{e.currentTarget.style.transform='scale(1.1) translateY(-2px)'}}
       onMouseLeave={e=>{e.currentTarget.style.transform='scale(1)'}}
     ><ArrowUp size={20}/></button>
@@ -346,7 +346,7 @@ function PImg({ src, ph, title }) {
 
 /* ── PROJECT CARD ── */
 const AC = {
-  purple:{border:'rgba(124,58,237,.35)',glow:'rgba(124,58,237,.12)',tag:'rgba(124,58,237,.08)',tagBg:'rgba(124,58,237,.1)',text:'var(--purple)'},
+  purple:{border:'rgba(59,130,246,.35)',glow:'rgba(59,130,246,.12)',tag:'rgba(59,130,246,.08)',tagBg:'rgba(59,130,246,.1)',text:'var(--purple)'},
   cyan:  {border:'rgba(8,145,178,.35)', glow:'rgba(8,145,178,.12)', tag:'rgba(8,145,178,.08)', tagBg:'rgba(8,145,178,.1)', text:'var(--cyan)'},
   gold:  {border:'rgba(217,119,6,.35)', glow:'rgba(217,119,6,.12)', tag:'rgba(217,119,6,.08)', tagBg:'rgba(217,119,6,.1)', text:'var(--gold)'},
 }
@@ -449,7 +449,7 @@ const CERTS = [
   {title:'ProSimulator Certification',org:'ProSim'},
 ]
 const EDU = [
-  {school:'Kongu Engineering College',degree:'B.E. — Mechanical Engineering',period:'2024 – 2028',score:'CGPA 8.74 / 10.0',icon:'🎓'},
+  {school:'Kongu Engineering College',degree:'B.E. — Mechanical Engineering',period:'2024 – 2028',score:'CGPA 8.79 / 10.0',icon:'🎓'},
   {school:'PM SHRI Kendriya Vidyalaya No.1, Madurai',degree:'Class XII — CBSE',period:'2024',score:'85.6%',icon:'📚'},
   {school:'PM SHRI Kendriya Vidyalaya No.1, Madurai',degree:'Class X — CBSE',period:'2022',score:'74.6%',icon:'📖'},
 ]
@@ -462,7 +462,7 @@ const ACHV = [
 ]
 const ACHV_C = {
   gold:  {bg:'rgba(217,119,6,.08)',  border:'rgba(217,119,6,.3)',  text:'var(--gold)',   glow:'rgba(217,119,6,.15)'},
-  purple:{bg:'rgba(124,58,237,.08)', border:'rgba(124,58,237,.3)', text:'var(--purple)', glow:'rgba(124,58,237,.15)'},
+  purple:{bg:'rgba(59,130,246,.08)', border:'rgba(59,130,246,.3)', text:'var(--purple)', glow:'rgba(59,130,246,.15)'},
   cyan:  {bg:'rgba(8,145,178,.08)',  border:'rgba(8,145,178,.3)',  text:'var(--cyan)',   glow:'rgba(8,145,178,.15)'},
 }
 
@@ -501,7 +501,7 @@ export default function App() {
         }}>
           <div className="grid-bg" style={{position:'absolute',inset:0,opacity:.5,maskImage:'radial-gradient(ellipse 80% 80% at 50% 50%,black,transparent)',WebkitMaskImage:'radial-gradient(ellipse 80% 80% at 50% 50%,black,transparent)'}}/>
           <Particles/>
-          <div className="orb" style={{width:700,height:700,background:'rgba(124,58,237,0.1)',top:'-25%',left:'-15%'}}/>
+          <div className="orb" style={{width:700,height:700,background:'rgba(59,130,246,0.1)',top:'-25%',left:'-15%'}}/>
           <div className="orb" style={{width:500,height:500,background:'rgba(8,145,178,0.08)',bottom:'-15%',right:'-10%'}}/>
 
           {/* LEFT — text */}
@@ -541,7 +541,7 @@ export default function App() {
             </Reveal>
             <Reveal delay={400}>
               <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:'1rem',maxWidth:360}}>
-                {[{n:8.74,s:'CGPA',sfx:'',color:'var(--purple)'},{n:7,s:'Projects',sfx:'+',color:'var(--cyan)'},{n:5,s:'Awards',sfx:'',color:'var(--gold)'}].map(m=>(
+                {[{n:8.79,s:'CGPA',sfx:'',color:'var(--purple)'},{n:7,s:'Projects',sfx:'+',color:'var(--cyan)'},{n:5,s:'Awards',sfx:'',color:'var(--gold)'}].map(m=>(
                   <div key={m.s} className="stat-card">
                     <div style={{fontSize:'1.8rem',fontWeight:800,fontFamily:'var(--ff-mono)',color:m.color}}><Counter to={m.n} suffix={m.sfx}/></div>
                     <div style={{fontSize:'.65rem',textTransform:'uppercase',letterSpacing:'.15em',color:'var(--text-3)',marginTop:'.3rem',fontWeight:600}}>{m.s}</div>
@@ -551,19 +551,13 @@ export default function App() {
             </Reveal>
           </div>
 
-          {/* RIGHT — Engine fills the entire right half, full height */}
+          {/* RIGHT — Engine */}
           <div style={{
             position: 'relative',
             minHeight: '100vh',
             display: 'flex',
             alignItems: 'stretch',
           }}>
-            {/* Subtle left-edge glow separator */}
-            <div style={{
-              position: 'absolute', left: 0, top: '8%', bottom: '8%', width: 1,
-              background: 'linear-gradient(to bottom, transparent, rgba(124,58,237,0.5), rgba(8,145,178,0.4), transparent)',
-              pointerEvents: 'none', zIndex: 2,
-            }}/>
             <div style={{ flex: 1, position: 'relative' }}>
               <Engine3D />
             </div>
@@ -579,7 +573,7 @@ export default function App() {
                 <div className="card" style={{padding:'2rem'}}>
                   <p style={{fontSize:'1.05rem',lineHeight:1.85,color:'var(--text-2)',marginBottom:'1rem'}}>
                     I'm a Mechanical Engineering student at <span style={{color:'var(--text)',fontWeight:700}}>Kongu Engineering College</span> with a CGPA of{' '}
-                    <span className="tgcg" style={{fontWeight:800}}>8.74</span>. I bridge two worlds: the precision of mechanical systems and the elegance of software development.
+                    <span className="tgcg" style={{fontWeight:800}}>8.79</span>. I bridge two worlds: the precision of mechanical systems and the elegance of software development.
                   </p>
                   <p style={{fontSize:'1rem',lineHeight:1.85,color:'var(--text-2)'}}>
                     From designing a jet engine in PTC Creo to shipping a full-stack MERN application — I believe the best engineers are also builders who can code.
@@ -614,7 +608,7 @@ export default function App() {
                   {[['all','All Work'],['mech','Mechanical'],['software','Software']].map(([k,label])=>(
                     <button key={k} onClick={()=>setProjF(k)} style={{padding:'.5rem 1.2rem',borderRadius:9999,border:'none',cursor:'pointer',fontSize:'.85rem',fontWeight:700,fontFamily:'var(--ff-display)',transition:'all .25s',
                       background:projF===k?'var(--grad)':'transparent',color:projF===k?'#fff':'var(--text-2)',
-                      boxShadow:projF===k?'0 4px 16px rgba(124,58,237,0.3)':'none'}}>{label}</button>
+                      boxShadow:projF===k?'0 4px 16px rgba(59,130,246,0.3)':'none'}}>{label}</button>
                   ))}
                 </div>
                 <span style={{fontSize:'.75rem',fontFamily:'var(--ff-mono)',color:'var(--text-3)',fontWeight:600}}>{filtProj.length} project{filtProj.length!==1?'s':''}</span>
@@ -627,7 +621,7 @@ export default function App() {
         {/* ═══ MECHANICAL ═══ */}
         <section id="mechanical" className="section">
           <div className="divider" style={{position:'absolute',top:0,left:0,right:0}}/>
-          <div className="orb" style={{width:600,height:600,background:'rgba(124,58,237,0.07)',top:'5%',left:'-15%'}}/>
+          <div className="orb" style={{width:600,height:600,background:'rgba(59,130,246,0.07)',top:'5%',left:'-15%'}}/>
           <div className="container" style={{position:'relative',zIndex:1}}>
             <Reveal>
               <div style={{display:'flex',alignItems:'center',gap:'.75rem',marginBottom:'1rem'}}>
@@ -818,7 +812,7 @@ export default function App() {
           <div className="container" style={{padding:'2.5rem 1.25rem',display:'flex',flexWrap:'wrap',alignItems:'center',justifyContent:'space-between',gap:'1.5rem'}}>
             <div>
               <div style={{display:'flex',alignItems:'center',gap:'.625rem',fontFamily:'var(--ff-display)',fontWeight:800,fontSize:'1.1rem'}}>
-                <span style={{width:36,height:36,borderRadius:'.625rem',background:'var(--grad)',display:'grid',placeItems:'center',color:'#fff',fontWeight:900,fontSize:'1rem',boxShadow:'0 4px 16px rgba(124,58,237,0.3)'}}>D</span>
+                <span style={{width:36,height:36,borderRadius:'.625rem',background:'var(--grad)',display:'grid',placeItems:'center',color:'#fff',fontWeight:900,fontSize:'1rem',boxShadow:'0 4px 16px rgba(59,130,246,0.3)'}}>D</span>
                 <span className="tg">Dharanidharan R S</span>
               </div>
               <p style={{marginTop:'.5rem',fontSize:'.8rem',color:'var(--text-3)'}}>Built with React + Vite · Designed with precision.</p>

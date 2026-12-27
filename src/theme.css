@@ -129,9 +129,9 @@ input, textarea { font-family: inherit; }
 .btn-main {
   background: var(--purple);
   color: #fff;
-  box-shadow: 0 4px 20px rgba(124,58,237,0.3);
+  box-shadow: 0 4px 20px rgba(59,130,246,0.3);
 }
-.btn-main:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(124,58,237,0.45); }
+.btn-main:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(59,130,246,0.45); }
 
 .btn-out {
   background: transparent;
@@ -210,8 +210,8 @@ body.dark .cert { background: rgba(252,211,77,0.04); border-color: rgba(252,211,
 /* ── Grid background ── */
 .grid-bg {
   background-image:
-    linear-gradient(rgba(124,58,237,0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(124,58,237,0.06) 1px, transparent 1px);
+    linear-gradient(rgba(59,130,246,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59,130,246,0.06) 1px, transparent 1px);
   background-size: 48px 48px;
   animation: gridMove 25s linear infinite;
   position: relative;
@@ -270,7 +270,7 @@ body.dark .nav-scroll {
 .highlight { background: var(--surface2); border-left: 3px solid var(--purple); border-radius: 0 0.5rem 0.5rem 0; padding: 0.75rem 1.25rem; }
 
 /* ── Timeline dot ── */
-.t-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--purple); box-shadow: 0 0 12px rgba(124,58,237,0.3); flex-shrink: 0; margin-top: 1.5rem; }
+.t-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--purple); box-shadow: 0 0 12px rgba(59,130,246,0.3); flex-shrink: 0; margin-top: 1.5rem; }
 /* ── Input ── */
 .inp {
   width: 100%;
@@ -285,7 +285,7 @@ body.dark .nav-scroll {
   position: relative;
   z-index: 1;
 }
-.inp:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(124,58,237,0.1); }
+.inp:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(59,130,246,0.1); }
 .inp::placeholder { color: var(--text-3); }
 
 /* ── Orb ──
